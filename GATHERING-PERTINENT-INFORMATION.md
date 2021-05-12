@@ -25,8 +25,8 @@ Smart locker systems are secure storage and distribution systems with that type 
 
 # 3.![](https://i.ytimg.com/vi/VfAOwO1o2fI/maxresdefault.jpg)
 ## MATERIALS REQUIRED
-|COMPONENTS|EXPLAINATION|COST (in RS)|
-|----------|------------|------------|
+|COMPONENTS|MECHANISM|COST (in RS)|
+|----------|---------|------------|
 |Arduino| Arduino is a single-board microcontroller|600|
 |BC547B|The NPN[3] Bipolar Transistor is designed for use in linear and switching applications|350|
 |RESISTOR|A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element|150|
