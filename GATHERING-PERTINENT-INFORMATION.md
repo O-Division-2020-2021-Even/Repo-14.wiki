@@ -24,3 +24,31 @@ Smart locker systems are secure storage and distribution systems with that type 
 
 
 # 3.![](https://i.ytimg.com/vi/VfAOwO1o2fI/maxresdefault.jpg)
+## MATERIALS REQUIRED
+|COMPONENTS|EXPLAINATION|COST (in RS)|
+|----------|------------|------------|
+|Arduino| Arduino is a single-board microcontroller|600|
+|BC547B|The NPN[3] Bipolar Transistor is designed for use in linear and switching applications|350|
+|RESISTOR|A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element|150|
+|IN4007|It is a rectifier diode with these features – low forward voltage, high current capability, low leakage current, high surge capability.|82|
+|LED|A light-emitting diode (LED) is a twolead semiconductor light source.|7|
+|RELAY|Relay is an electromagnetic device which is used to isolate two circuits electrically and connect them magnetically.|250|
+|ELECTROMAGNETIC LOCK|maglock is a locking device that consists of an electromagnet and an armature plate.|3000|
+|LOCK DRIVER CIRCUIT|A driver circuit is needed to drive the electromagnetic lock|  |
+|GSM SIM 300|A GSM Modem is a device that modulates and demodulates the GSM signals and in this particular case 2G signals|500|
+|  |   |4939|
+
+
+SOURCE = http://ijcsit.com/docs/Volume%206/vol6issue06/ijcsit2015060671.pdf
+
+
+
+
+
+
+  
+
+
+
+         
+         
