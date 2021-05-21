@@ -17,7 +17,7 @@
 
 ### List of objectives:
 * Automatic
-* Square
+* Square shape
 * Portable
 * Necklace
 * Easy to carry
@@ -30,9 +30,9 @@
 
 ### List of functions
 * Light in the box
-* Alarm
+* Alarm when the door is not locked
 * Alert system
 
 ## Problem Defination
-
+The locker must be fully automatic and of sqaure shape, portable, light weight, should serve the purpose of storing necklace.locker should be cube of 1ft where the budget must be less than 3000 rupees, having capacity of storing 2 necklaces with 3 steps of divisions. Which must also have light in the box when it is open with proper alarm system.
 
