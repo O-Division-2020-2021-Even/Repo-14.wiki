@@ -1,6 +1,6 @@
 # GATHERING PERTINENT INFORMATION
 ## NEED STATEMENT
-### Garvit jewelery shop in hubballi needs automatic safe lockers to store the jewwlry and other ornaments
+### Garvit jewelery shop in hubballi needs automatic safe lockers to store the jewelery and other ornaments
 
 
 ## INTRODUCTION ABOUT SMART LOCKERS
