@@ -1,0 +1,12 @@
+# **PUGH CHART**
+
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4|
+|-------------------|---------|----------|----------|----------|---------|
+|Ease of Use|8|DATUM|+|++|-|
+|Portability|6|DATUM|+|+|+|
+|Safety|9|DATUM|0|+|+|
+|Cost|6|DATUM|-|0|-|
+|Standard Parts|7|DATUM|+|+|+|
+|Score(+)||0|21|38|22|
+|Score(-)||0|6|0|14|
+|Total||0|15|38|8|
