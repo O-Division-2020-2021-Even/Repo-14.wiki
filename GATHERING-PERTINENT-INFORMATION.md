@@ -10,10 +10,16 @@ Smart locker systems are secure storage and distribution systems with that type 
 ##  WHAT ARE THE EXISTING SOLUTIONS OF SMART LOCKER
 ### 1.ELECTRONIC SAFE 
 ![](https://images-na.ssl-images-amazon.com/images/I/61S4%2Bl6oCgL._AC_SX425_.jpg)
+
+### An electronic lock (or electric lock) is a locking device which operates by means of electric current. Electric locks are sometimes stand-alone with an electronic control assembly mounted directly to the lock. Electric locks may be connected to an access control system, the advantages of which include: key control, where keys can be added and removed without re-keying the lock cylinder; fine access control, where time and place are factors; and transaction logging, where activity is recorded. Electronic locks can also be remotely monitored and controlled, both to lock and to unlock.
 ### 2.DIGI LOCKER
 ![](https://www.hafele.com/INTERSHOP/static/WFS/Haefele-HAC-Site/-/Haefele/en_US/images/default/pin-code-lock-advanced-security_231.98.110_231.98.111_x/01576923_0.jpg)
-### 3.JEWELERY LOCKER
+
+### Keypad locks are available in two varieties, individual locks or locks that are part of a larger security system. Individual locks contain all of the hardware and controls of the lock in a single unit, while locks that are part of a larger system typically draw their power from elsewhere in the building. Regardless of whether the lock is part of a security system or not, the actual lock mechanism works by needing a small electrical current to release the lock bolt. The current is generated when the proper code is entered at the keypad.
+### 3.COMBINATION LOCKER
 ![](https://5.imimg.com/data5/SB/HJ/MY-21456974/safe-deposit-lockers-500x500.jpg)
+
+### The typical combination lock has a combination dial that is attached to a spindle. Inside the lock, the spindle runs through several wheels and a drive cam.
 
 
 ## DO IT YOURSERLF MODELS (DIY)
