@@ -32,7 +32,7 @@ After the comparision in pugh chart DESIGN 2 is more suitable
 |Material Interaction|Yes|
 
 
-|Locker Mechanism|Casing|
+|Locking Mechanism|Casing|
 |----------------|------|
 |Data Interaction|Yes|
 |Material Interaction|Yes|
