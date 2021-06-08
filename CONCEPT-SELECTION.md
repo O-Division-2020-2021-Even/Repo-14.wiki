@@ -1,3 +1,23 @@
+# **Assigned Weights**
+|Design Objectives|Weights| Justifcation|
+|-----------------|-------|-------------|
+|Ease Of Use|8|Product should be easy to use with complications for the user|
+|Portability|6|Product should be protable|
+|Safety|9|safety is the highest priority for locker|
+|cost|6|It should be affordable|
+|Standard Parts|7|Usage of standard parts is necessary|
+
+
+
+
+
+
+
+
+
+
+
+
 # **PUGH CHART**
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4|
