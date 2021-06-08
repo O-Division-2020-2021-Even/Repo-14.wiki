@@ -20,6 +20,24 @@ After the comparision in pugh chart DESIGN 2 is more suitable
 
 ![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/function%20tree.jfif)
 
+# **Interaction between subsystems**
+|User Interface|Locking Mechanism|
+|--------------|-----------------|
+|Data Interaction|Yes|
+|Material Interaction|No|
+
+|User Interface|Casing|
+|--------------|------|
+|Data Interaction|No|
+|Material Interaction|Yes|
+
+
+|Locker Mechanism|Casing|
+|----------------|------|
+|Data Interaction|Yes|
+|Material Interaction|Yes|
+
+
 
 
 
