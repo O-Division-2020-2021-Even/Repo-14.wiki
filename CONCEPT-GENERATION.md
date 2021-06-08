@@ -21,16 +21,7 @@
  # **FUNCTION TREE**
 
 
-|_|SMART LOCKER|_|
-|-|------------|-|
-|CASING |USER INPUT|ALERT USER|
-|Open box|Receive command|Alarm system|
-|Open lock|Execute command|Enable light while the box is open|
-|Forming compartments|(from user)|-|
-|Holding the box|-|-|
-|Close lock|-|-|
-|Close box|-|-|
-
+![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/function%20tree.jfif)
 
 # **MORPHOLOGICAL CHART**
 
