@@ -33,4 +33,9 @@
 |4|Forming compartments|Drawers|Steps division|Slots|-|
 |5|Alert owner in case of unauthorized access|Mobile app(Text message)|Electrical Siren|Light when locker is not properly locked|Motion detector (IR sensors)|
 
+#  **GENERATED CONCEPTS**
+## DESIGN 1
+
+
+
 
