@@ -10,3 +10,10 @@
 |Score(+)||0|21|38|22|
 |Score(-)||0|6|0|14|
 |Total||0|15|38|8|
+
+# SELECTED DESIGN
+After the comparision in pugh chart DESIGN 2 is more suitable
+
+
+
+
