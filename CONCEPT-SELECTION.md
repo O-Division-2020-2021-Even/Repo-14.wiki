@@ -18,6 +18,8 @@ After the comparision in pugh chart DESIGN 2 is more suitable
 
 # FUNCTION CLUSTERING
 
+![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/function%20tree.jfif)
+
 
 
 
