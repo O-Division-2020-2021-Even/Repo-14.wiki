@@ -23,7 +23,7 @@
 * Easy to carry
 
 # Problem Definition version 1.1:-
-### Design a automatic smart locker which is fully securev,portable, light weight and square in shape for holding necklace. Materials which are not harmfull must be used.
+### Design a automatic smart locker which is fully secure, portable, light weight and square in shape for holding necklace. Materials which are not harmfull must be used.
 
 ### List of constraints
 *  size of locker 1ft*1ft*1ft
