@@ -1,11 +1,11 @@
 # **Assigned Weights**
-|Design Objectives|Weights| Justifcation|
-|-----------------|-------|-------------|
-|Ease Of Use|8|Product should be easy to use with complications for the user|
-|Portability|6|Product should be protable|
-|Safety|9|safety is the highest priority for locker|
-|cost|6|It should be affordable|
-|Standard Parts|7|Usage of standard parts is necessary|
+|Design Objectives|Weights|
+|-----------------|-------|
+|Ease Of Use|8|
+|Portability|6|
+|Safety|9|
+|cost|6|
+|Standard Parts|7|U
 
 
 
