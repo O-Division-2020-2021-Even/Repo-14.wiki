@@ -23,7 +23,7 @@
 * Easy to carry
 
 # Problem Definition version 1.1:-
-### Design a automatic smart locker which is portable, light weight and square in shape for holding necklace. Materials which are not harmfull must be used.
+### Design a automatic smart locker which is fully securev,portable, light weight and square in shape for holding necklace. Materials which are not harmfull must be used.
 
 ### List of constraints
 *  size of locker 1ft*1ft*1ft
@@ -32,7 +32,7 @@
 * 2 divisions to hold 2 necklaces
 
 # Problem Definition version 1.2:-
-### Design a automatic smart locker which is portable,light weight and square in shape for holding necklace. Materials  which are not harmfull must be used.Design a locker of size 1ft1ft1ft,where the cost must be within 3000 rupees and having2 divisions to hold 2 necklace.
+### Design a automatic smart locker which is fully secure, portable, light weight and square in shape for holding necklace. Materials  which are not harmfull must be used. Design a locker of size 1ft1ft1ft,where the cost must be within 3000 rupees and having2 divisions to hold 2 necklace.
 
 
 
@@ -41,7 +41,7 @@
 * Alarm when the door is not locked
 * Alert system
 
-## Problem Defination version 1.3:-
-### Design a automatic smart locker which is portable, light weight and square in shape for holding necklace. Materials which are not harmfull must be used. Design a locker of size 1ft1ft1ft,where the cost must be within 3000 rupees and having2 divisions to hold 2 necklace. Design a smart locker having light inside the box and alert the user in case of unauthorized access.
+## Problem Definition version 1.3:-
+### Design a automatic smart locker which is fully secure portable, light weight and square in shape for holding necklace. Materials which are not harmfull must be used. Design a locker of size 1ft1ft1ft,where the cost must be within 3000 rupees and having2 divisions to hold 2 necklace. Design a smart locker having light inside the box and alert the user in case of unauthorized access.
 
 
