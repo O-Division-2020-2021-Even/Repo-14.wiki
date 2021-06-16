@@ -15,7 +15,7 @@
 |11|Any alarm if locker is not locked properly?|Yes|-|-|:heavy_check_mark:|
 |12|Do you want alert system?|Yes|-|-|:heavy_check_mark:| 
 
-### List of objectives:
+## List of objectives:
 * Automatic
 * Square shape
 * Portable
@@ -25,7 +25,7 @@
 # Problem Definition version 1.1:-
 ### Design a automatic smart locker which is fully secure, portable, light weight and square in shape for holding necklace. Materials which are not harmfull must be used.
 
-### List of constraints
+## List of constraints
 *  size of locker 1ft*1ft*1ft
 * cost within 3000 rupees
 * capacity to hold 2 necklaces
@@ -36,7 +36,7 @@
 
 
 
-### List of functions
+## List of functions
 * Light in the box
 * Alarm when the door is not locked
 * Alert system
