@@ -1,17 +1,17 @@
 # **LIST OF FUNCTIONS**
 
-|SL.NO|Functions from user perspective|Functions from Designer Perspective|
-|-----|-------------------------------|-----------------------------------|
-|1.|Hold Necklace|Hold Necklace|
-|2.|Alert User|Open Box|
-|3.|-|Close Box|
-|4.|-|Alert Owner|
-|5.|-|Open Lock|
-|6.|-|Close Lock|
-|7.|-|Compartments|
-|8.|-|Accept input from user|
-|9.|-|Casing|
-|10.|-|Hold the Box|
+|SL.NO|Functions|
+|-----|---------|
+|1.|Hold Necklace|
+|2.|Open Box|
+|3.|Close Box|
+|4.|Alert Owner|
+|5.|Open Lock|
+|6.|Close Lock|
+|7.|Compartments|
+|8.|Accept input from user|
+|9.|Casing|
+|10.|Hold the Box|
 
 
 
