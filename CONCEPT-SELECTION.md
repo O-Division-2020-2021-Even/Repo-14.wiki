@@ -74,7 +74,7 @@ After the comparision in pugh chart DESIGN 3 is more suitable
 
 # FUNCTION CLUSTERING
 
-![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/function%20tree.jfif)
+![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/FUNCTION%20CLUSTERING.png)
 
 # **Interaction between subsystems**
 |User Interface|Locking Mechanism|
