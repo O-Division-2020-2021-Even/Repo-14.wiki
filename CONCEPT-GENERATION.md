@@ -21,7 +21,7 @@
  # **FUNCTION TREE**
 
 
-![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/function%20tree.jfif)
+![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/FT.png)
 
 # **MORPHOLOGICAL CHART**
 
