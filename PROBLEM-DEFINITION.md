@@ -17,6 +17,7 @@
 
 ## List of objectives:
 * Automatic
+* Fully secure
 * Square shape
 * Portable
 * To hold Necklace
