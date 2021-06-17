@@ -77,21 +77,24 @@ After the comparision in pugh chart DESIGN 3 is more suitable
 ![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/FUNCTION%20CLUSTERING.png)
 
 # **Interaction between subsystems**
-|User Interface|Locking Mechanism|
-|--------------|-----------------|
-|Data Interaction|Yes|
-|Material Interaction|No|
+|Locker Mechanism|User interface|casing|
+|----------------|--------------|------|
+|Material interaction|No|Yes|
+|Data interaction|No|Yes|
+|spatial interaction|No|Yes|
 
-|User Interface|Casing|
-|--------------|------|
-|Data Interaction|No|
-|Material Interaction|Yes|
+|Casing|Locker Mechanism|User interface|
+|------|----------------|--------------|
+|Material interaction|Yes|No|
+|Data interaction|Yes|No|
+|spatial interaction|No|Yes|
 
+|User interface|Locker Mechanism|casing|
+|--------------|----------------|------|
+|Material interaction|No|No|
+|Data interaction|Yes|Yes|
+|spatial interaction|No|No|
 
-|Locking Mechanism|Casing|
-|----------------|------|
-|Data Interaction|Yes|
-|Material Interaction|Yes|
 
 
 
