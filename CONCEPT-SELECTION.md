@@ -70,7 +70,7 @@
 # SELECTED DESIGN
 After the comparision in pugh chart DESIGN 3 is more suitable
 
-![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/design%203%20upload.jfif)
+![](https://github.com/O-Division-2020-2021-Even/Repo-14/blob/main/DESIGN%203%20NEW.jfif)
 
 # FUNCTION CLUSTERING
 
